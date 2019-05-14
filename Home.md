@@ -6,5 +6,7 @@ Contents
 
 [2. Practices](https://github.com/trungung/kotlin-learning/wiki/Practices)
 
-[3. References](https://github.com/trungung/kotlin-learning/wiki/References)
+[3. Interview Questions](https://github.com/trungung/kotlin-learning/wiki/Kotlin-Interview-Questions)
+
+[4. References](https://github.com/trungung/kotlin-learning/wiki/References)
 
