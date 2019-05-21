@@ -10,3 +10,6 @@ Contents
 
 [4. References](https://github.com/trungung/kotlin-learning/wiki/References)
 
+
+***
+https://developer.android.com/kotlin/resources#documentation
