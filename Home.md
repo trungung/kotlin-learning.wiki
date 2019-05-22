@@ -13,4 +13,5 @@ Contents
 [5. OOP](https://github.com/trungung/kotlin-learning/wiki/Object-oriented-Programming)
 
 ***
-https://developer.android.com/kotlin/resources#documentation
+1. https://developer.android.com/kotlin/resources#documentation
+2. https://www.programiz.com/kotlin-programming/
